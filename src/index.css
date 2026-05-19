@@ -1,0 +1,9 @@
+.darkTheme {
+    background: black;
+    color: white;
+}
+
+.lightTheme {
+    background: white;
+    color: black;
+}
